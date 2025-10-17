@@ -1,0 +1,7 @@
+{
+  "name": "Biluanimate",
+  "description": "Create animated GIFs from your images and prompts. Just give a image type and your animation is redy",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
